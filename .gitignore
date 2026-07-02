@@ -1,0 +1,11 @@
+# Artefactos de entrenamiento intermedios (pesados, regenerables)
+postraining_gemma3/outputs/**/checkpoint-*/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporales
+*.log
+~$*
+.claude/
