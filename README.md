@@ -14,7 +14,7 @@ campesinado, migración, desigualdad.
 Todo el entrenamiento corrió en una laptop con RTX 3050 de 4 GB de VRAM y
 8 GB de RAM, con cuantización de 4 bits (QLoRA) y adapters LoRA. No hace
 falta una GPU de datacenter para correr un ciclo completo de alineación;
-sí hace falta pelearse con la memoria, y este repo documenta esa pelea.
+la memoria queda un poco corta ,sin embargo con el tiempo suficiente se puede realizar .
 
 ## Qué hay en el repo
 
